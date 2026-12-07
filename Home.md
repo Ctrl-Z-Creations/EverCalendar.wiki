@@ -1,8 +1,8 @@
-![[EverCalendar](https://raw.githubusercontent.com/Ctrl-Z-Creations/EverCalendar/main/media/EVC_Slide_1.jpg)](https://raw.githubusercontent.com/Ctrl-Z-Creations/EverCalendar/main/media/EVC_Slide_1.jpg)
+![EverCalendar](https://raw.githubusercontent.com/Ctrl-Z-Creations/EverCalendar/main/media/EVC_Slide_1.jpg)
 
 **EverCalendar** is a guild calendar for raids, dungeons, PvP and social nights in WoW Forever. Officers set up the schedule once; members see what's coming, pick their roles and answer in one click. The addon fills the roster for you, syncs with guildmates who have it, and works with the game's own guild calendar so members without the addon can still sign up.
 
-> 🧪 **EverCalendar is in beta.** If something doesn't work the way this wiki says, please [[open an issue](https://github.com/Ctrl-Z-Creations/EverCalendar/issues)](https://github.com/Ctrl-Z-Creations/EverCalendar/issues) with a screenshot.
+> 🧪 **EverCalendar is in beta.** If something doesn't work the way this wiki says, please [open an issue](https://github.com/Ctrl-Z-Creations/EverCalendar/issues) with a screenshot.
 
 ## Quick start
 
@@ -26,6 +26,6 @@ Want to look around first? Type `/evc demo` to fill the window with a made-up gu
 
 ## Feedback
 
-Found a bug or have an idea? [[Open an issue on GitHub](https://github.com/Ctrl-Z-Creations/EverCalendar/issues)](https://github.com/Ctrl-Z-Creations/EverCalendar/issues) or leave a comment on the CurseForge page. If you use BugSack, include its error text.
+Found a bug or have an idea? [Open an issue on GitHub](https://github.com/Ctrl-Z-Creations/EverCalendar/issues) or leave a comment on the CurseForge page. If you use BugSack, include its error text.
 
-EverCalendar is free and made by Sylverbenry of Ctrl+Z Creations. If it's earned a spot in your addon folder, you can [[support me on Ko-fi](https://ko-fi.com/ctrlzcreations)](https://ko-fi.com/ctrlzcreations).
+EverCalendar is free and made by Sylverbenry of Ctrl+Z Creations. If it's earned a spot in your addon folder, you can [support me on Ko-fi](https://ko-fi.com/ctrlzcreations).
